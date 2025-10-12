@@ -22,7 +22,7 @@ Generate early warnings for timely action
 
 Integration with Big Data Analytics, Edge Computing, and Cloud Platforms ensures seamless data flow and scalable performance. An interactive GIS dashboard provides visual insights to help governments, NGOs, and communities make informed environmental decisions.
 
-🧠 Tech Stack Category Technologies Frontend React.js / Next.js, Tailwind CSS Backend Node.js / Express.js Database MongoDB / PostgreSQL AI & ML Python (TensorFlow, PyTorch, OpenCV, Scikit-learn) IoT Integration Arduino / Raspberry Pi, MQTT Protocol Cloud & Storage AWS / Google Cloud / Microsoft Azure Data Visualization Power BI / Grafana / Plotly Dash Mapping & GIS Leaflet.js / Google Maps API / QGIS Version Control Git & GitHub ⚙️ Key Features
+🧠 Tech Stack Category Technologies Frontend React.js / Next.js,  AI & ML Python (TensorFlow, PyTorch, OpenCV, Scikit-learn) IoT Integration Arduino / Raspberry Pi, MQTT Protocol Cloud & Storage AWS / Google Cloud / Microsoft Azure Data Visualization Power BI / Grafana / Plotly Dash Mapping & GIS Leaflet.js / Google Maps API / QGIS Version Control Git & GitHub ⚙️ Key Features
 
 ✅ Real-time Monitoring: Detect plastic waste using IoT sensors and drone cameras. ✅ AI Image Recognition: Classify and quantify plastic types with computer vision. ✅ Predictive Forecasting: Forecast drift and accumulation zones using ML models. ✅ GIS Mapping: Visualize pollution intensity through interactive heatmaps. ✅ Cloud Integration: Store, analyze, and manage large datasets securely. ✅ Early Alerts: Automated alerts for critical pollution levels. ✅ Dashboard Insights: For policymakers, NGOs, and environmental researchers. ✅ Scalable & Modular: Easily adaptable for global water bodies and ecosystems.
 
