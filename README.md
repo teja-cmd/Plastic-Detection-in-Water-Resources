@@ -43,3 +43,6 @@ Drives sustainable innovation in marine conservation
 🧭 Conclusion
 
 AquaGuard AI is not just a monitoring system — it’s a technological movement towards cleaner and sustainable aquatic ecosystems. By merging AI, IoT, and environmental intelligence, we can restore balance to our waters and secure a healthier future for generations to come. 🌏
+
+![WhatsApp Image 2025-10-12 at 11 48 25_0569def2](https://github.com/user-attachments/assets/ed3fd815-ad5d-465f-9fe1-87a41bf838f9)
+
